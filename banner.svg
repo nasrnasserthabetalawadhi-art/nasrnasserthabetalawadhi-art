@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Nasr Nasser Alawadhi — Cybersecurity, Software Engineering & AI Automation">
+  <defs>
+    <linearGradient id="bannerBg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="60%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="accent2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="50%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <pattern id="grid2" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="0.6" opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="260" rx="16" fill="url(#bannerBg2)"/>
+  <rect width="1200" height="260" rx="16" fill="url(#grid2)"/>
+  <rect x="0" y="0" width="1200" height="4" fill="url(#accent2)"/>
+
+  <!-- Right Emblem matching Logo 02 (NA Circuit Monogram) -->
+  <circle cx="1040" cy="130" r="76" fill="#0B1120" stroke="url(#accent2)" stroke-width="3.5"/>
+  <path d="M992 114 L982 130 L992 146" fill="none" stroke="#6366F1" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M1088 114 L1098 130 L1088 146" fill="none" stroke="#06B6D4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M1008 152 V108 L1035 152 V108" fill="none" stroke="#F8FAFC" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M1046 152 L1061 108 L1076 152 M1051 137 H1071" fill="none" stroke="url(#accent2)" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Left Typography (large enough to stay legible when scaled on mobile) -->
+  <text x="64" y="84" font-family="JetBrains Mono, Consolas, monospace" font-size="16" font-weight="700" letter-spacing="2" fill="#22D3EE">CYBERSECURITY · SOFTWARE ENGINEERING · AI AUTOMATION</text>
+  <text x="64" y="142" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="48" font-weight="700" fill="#F8FAFC">Nasr Nasser Alawadhi</text>
+  <text x="64" y="186" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="21" fill="#94A3B8">Defensive security tooling, reliable software, and automated workflows.</text>
+  <rect x="64" y="210" width="220" height="4" rx="2" fill="url(#accent2)"/>
+</svg>
